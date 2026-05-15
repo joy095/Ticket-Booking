@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Dynamic Form Filler",
+  "version": "1.0",
+  "description": "Fills dynamically generated login forms.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

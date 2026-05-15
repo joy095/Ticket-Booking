@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 300px;
+        padding: 15px;
+        font-family: Arial, sans-serif;
+      }
+      input,
+      select,
+      button {
+        width: 100%;
+        margin-bottom: 8px;
+        padding: 8px;
+        box-sizing: border-box;
+      }
+      button {
+        background: #fb792b;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-top: 5px;
+      }
+      button:hover {
+        background: #e0651f;
+      }
+      h4 {
+        margin-top: 15px;
+        margin-bottom: 5px;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 5px;
+      }
+      .row {
+        display: flex;
+        gap: 5px;
+      }
+      .row > * {
+        flex: 1;
+      }
+      .checkbox-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        font-size: 13px;
+      }
+      .checkbox-row input {
+        width: auto;
+        margin-right: 5px;
+        margin-bottom: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h4>1. Login</h4>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+
+    <h4>2. Journey Details</h4>
+    <input type="text" id="fromStation" placeholder="From (e.g., NDLS)" />
+    <input type="text" id="toStation" placeholder="To (e.g., MMCT)" />
+    <input type="text" id="journeyDate" placeholder="Date (DD/MM/YYYY)" />
+    <div class="row">
+      <select id="journeyClass">
+        <option value="All Classes">All Classes</option>
+        <option value="Sleeper (SL)">Sleeper (SL)</option>
+        <option value="AC 3 Tier (3A)">AC 3 Tier (3A)</option>
+        <option value="AC 2 Tier (2A)">AC 2 Tier (2A)</option>
+      </select>
+      <select id="journeyQuota">
+        <option value="GENERAL">GENERAL</option>
+        <option value="TATKAL">TATKAL</option>
+      </select>
+    </div>
+
+    <h4>3. Passenger Details</h4>
+    <input type="text" id="passName" placeholder="Passenger Name" />
+    <div class="row">
+      <input type="number" id="passAge" placeholder="Age" />
+      <select id="passGender">
+        <option value="">Gender</option>
+        <option value="M">Male</option>
+        <option value="F">Female</option>
+        <option value="T">Transgender</option>
+      </select>
+    </div>
+    <div class="row">
+      <select id="passBerth">
+        <option value="">No Preference</option>
+        <option value="LB">Lower</option>
+        <option value="MB">Middle</option>
+        <option value="UB">Upper</option>
+        <option value="SL">Side Lower</option>
+        <option value="SU">Side Upper</option>
+      </select>
+      <select id="paymentType">
+        <option value="2">BHIM/UPI (₹20 Fee)</option>
+        <option value="3">Cards/NetBanking (₹30 Fee)</option>
+      </select>
+    </div>
+    <input
+      type="text"
+      id="passMobile"
+      placeholder="Mobile Number"
+      maxlength="10"
+    />
+
+    <div class="checkbox-row">
+      <input type="checkbox" id="autoUpgrade" />
+      <label for="autoUpgrade">Auto Upgradation</label>
+    </div>
+
+    <button id="saveBtn">Save All Details</button>
+    <button id="fillFormBtn">Auto-Fill Current Page</button>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
